@@ -1,0 +1,14 @@
+# Web framework for building the REST API (/health, /chat)
+fastapi>=0.115.0,<1.0.0
+
+# ASGI server that runs the FastAPI application locally and on Render
+uvicorn[standard]>=0.32.0,<1.0.0
+
+# Official Google Gemini SDK (supports Gemini 4 models and gemini-embedding-001)
+google-genai>=3.5.0
+
+# Loads GEMINI_API_KEY and ALLOWED_ORIGINS from backend/.env into environment variables
+python-dotenv>=1.0.1,<2.0.0
+
+# Data validation library used by FastAPI schemas (ChatRequest / ChatResponse)
+pydantic>=2.9.0,<3.0.0

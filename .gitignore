@@ -1,0 +1,18 @@
+# Dependencies & virtual environments
+node_modules/
+venv/
+.venv/
+env/
+
+# Build outputs & caches
+dist/
+__pycache__/
+*.py[cod]
+*$py.class
+.vector_cache.json
+chroma_db/
+*.sqlite3
+
+# Environment secrets
+.env
+.env.*

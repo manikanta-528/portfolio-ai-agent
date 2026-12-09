@@ -1,0 +1,50 @@
+Overview & Profile:
+Sri Lakshmi Sai Manikanta Ravanam (also known as Manikanta Ravanam) is an Electrical & Electronics Engineering graduate (B.E., 2026) based in Amalapuram, Andhra Pradesh, India. He is open to all software engineering, AI application, data analytics, and core technology roles. He builds software using Python, SQL, and modern LLM tooling including RAG and MCP, backed by hands-on project experience in embedded systems, IoT, and computer vision.
+
+Contact & Coding Profiles:
+You can reach Manikanta Ravanam by email at srisairavanam@gmail.com or by phone at +91 6281235413. He is located in Amalapuram, Andhra Pradesh. His coding profiles are available on GitHub (https://github.com/manikanta-528) and LeetCode (https://leetcode.com/u/_manikanta-123/). A downloadable PDF copy of his resume is available via the Resume button on his portfolio website.
+
+Availability & Role Preferences:
+Manikanta graduated with his B.E. in Electrical & Electronics Engineering in 2026 and is available for full-time, entry-level, and internship roles. He is open to software engineering, AI application development, data analytics, and core engineering roles. For specific compensation or relocation preferences, visitors can contact him directly by email or phone.
+
+Education Background:
+Manikanta completed a B.E. in Electrical & Electronics Engineering at B.V.C. Institution of Technology & Science (2022 – 2026) with a CGPA of 7.42.
+
+Technical Skills — Programming Languages & Web Development:
+Manikanta's core programming languages are Python, SQL, and C/C++. For web development, he works with HTML, CSS, JavaScript, Bootstrap, and CSS Flexbox.
+
+Technical Skills — AI, LLMs, Data & Computer Vision:
+In artificial intelligence and large language models, he works with LLMs, Claude, Retrieval-Augmented Generation (RAG), Model Context Protocol (MCP), REST APIs, Prompt Engineering, and Context Engineering. For data and vision tasks, he uses Data Analytics, Data Visualization, and OpenCV.
+
+Technical Skills — Cloud, Platforms & Engineering Tools:
+His cloud and enterprise platform experience includes AWS (Basics), Snowflake (Basics), Salesforce, and ServiceNow. His daily development tools and software engineering practices include Visual Studio Code, Git, GitHub, SDLC, Agile methodologies, and QA & Testing.
+
+Internship Experience:
+Manikanta completed a four-month long-term Data Analytics Internship with Talent Shine India Pvt. Ltd. in collaboration with the Andhra Pradesh State Council of Higher Education (completed April 2026, certificate number TSI26DAL1395). He also completed a Short-Term Internship on VLSI listed on his resume.
+
+Projects Overview:
+Manikanta has three projects on his resume: a final year project, the Multi-Purpose Bluetooth Controlled Solar Agribot, and two minor projects, the AI-Based Real-Time Face Detection System and the IoT-Enabled Smart Alcohol Detection System. Together they cover embedded systems, computer vision, and IoT.
+
+Project 1 — Multi-Purpose Bluetooth Controlled Solar Agribot (Final Year Project):
+Manikanta's final year project is the Multi-Purpose Bluetooth Controlled Solar Agribot, built with a microcontroller, Bluetooth, Solar PV, and C/C++. It is a solar-powered, Bluetooth-controlled agricultural robot that automates seed sowing and field monitoring. He engineered the hardware-software interface using microcontrollers for wireless remote operation, aiming to reduce manual farm labor through a renewable energy solution.
+
+Project 2 — AI-Based Real-Time Face Detection System (Minor Project):
+Manikanta's minor project is an AI-Based Real-Time Face Detection System built with Python, OpenCV, and Haar Cascade classifiers. It identifies and tracks faces from a live camera feed, using frame-by-frame image processing for accurate face localization, and demonstrates his work in AI and computer vision.
+
+Haar Cascades — General Background (not specific to his implementation):
+Haar Cascade classifiers are a classic computer vision technique that detects objects such as faces quickly by computing light-and-dark rectangular Haar features with an integral image, selecting discriminative features with AdaBoost, and applying a multi-stage cascade that rejects non-face regions early. In general they are fast, but less accurate on side profiles, poor lighting, and occlusion than modern deep-learning detectors.
+
+Project 3 — IoT-Enabled Smart Alcohol Detection System (Minor Project):
+Manikanta's minor project is an IoT-Enabled Smart Alcohol Detection System built with C, Arduino, and an MQ-3 alcohol sensor. It is a safety-critical IoT system that integrates the MQ-3 sensor with an Arduino microcontroller for continuous real-time breath monitoring and automatically triggers safety alerts when a threshold is detected. Detailed wiring, pin-level, and calibration specifics are not covered here; visitors can contact Manikanta directly for those.
+
+Cross-Project Technical Summary:
+Across his Agribot, Face Detection, and Alcohol Detection projects, Manikanta demonstrates skills in embedded C/C++, Python, OpenCV, sensor interfacing, Bluetooth-based wireless control, IoT systems, and hardware-software integration. The common theme is building real-time systems that connect sensors, microcontrollers, and AI to solve practical problems in agriculture, safety, and computer vision.
+
+Certifications — Python, SQL & Web Development (NxtWave):
+Manikanta has earned four certifications from NxtWave: Programming Foundations with Python (August 2026), Introduction to Databases (SQL) (August 2026), Build Your Own Responsive Website using Bootstrap and Flexbox (June 2026), and Build Your Own Static Website using HTML, CSS, and Bootstrap (June 2026).
+
+Certifications — Salesforce, Tata & IBM:
+Manikanta is a Salesforce Certified Agentforce Specialist (December 2025, Credential ID 7308081). He also completed the GenAI Powered Data Analytics Job Simulation by Tata via Forage (December 2025), Visualizing Data with Python (DV0101EN) by IBM via edX (May 2024), and an SQL Certification from IBM.
+
+Recruiter FAQ — Key Strengths:
+Manikanta's core strength is combining software and AI skills (Python, SQL, REST APIs, RAG, and MCP) with practical hardware, sensor, IoT, and computer vision project experience. He also brings structured engineering discipline through SDLC, Agile workflows, QA testing, and cloud basics in AWS and Snowflake.
